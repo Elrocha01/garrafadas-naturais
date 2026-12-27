@@ -1,82 +1,223 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>850 Receitas Naturais — Garrafadas, Chás e Bem-Estar</title>
-<meta name="description" content="850 receitas naturais de garrafadas, chás e rotina de bem-estar para fazer em casa. Acesso imediato, pagamento único.">
+<meta name="description" content="+850 receitas naturais de garrafadas, chás e bem-estar para preparar na cozinha da sua casa. Acesso imediato, pagamento único de R$ 36,90.">
 <style>
 *{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f7f2e4;color:#1d2b1a;line-height:1.55}
 .wrap{max-width:760px;margin:auto;padding:0 18px 60px}
-.hero{background:linear-gradient(160deg,#173d1e,#245c2c);color:#fdf8ea;text-align:center;padding:38px 18px 30px;border-radius:0 0 28px 28px}
-.hero h1{font-size:clamp(28px,6vw,44px);line-height:1.12}.hero h1 span{color:#e9c46a}
-.hero p.sub{margin:12px auto;max-width:560px;color:#e8efdc}
-.hero img{width:min(340px,82vw);border-radius:14px;margin:14px auto;display:block;box-shadow:0 18px 40px #0006}
-.price{font-size:20px}.price b{font-size:40px;color:#e9c46a}
-.cta{display:block;background:linear-gradient(#f2c94c,#d9a521);color:#173d1e;font-weight:800;text-align:center;padding:17px;border-radius:999px;text-decoration:none;font-size:19px;margin:18px auto;max-width:520px;box-shadow:0 8px 22px #0004}
+.hero{background:linear-gradient(160deg,#173d1e,#245c2c);color:#fdf8ea;text-align:center;padding:38px 18px 34px;border-radius:0 0 28px 28px}
+.hero .kicker{letter-spacing:2px;font-weight:700;color:#e9c46a;font-size:14px}
+.hero h1{font-size:clamp(30px,6.5vw,46px);line-height:1.1;margin:8px 0}
+.hero h1 span{color:#e9c46a}
+.hero p.sub{margin:12px auto;max-width:580px;color:#e8efdc;font-size:18px}
+.hero img.mock{width:min(360px,84vw);border-radius:14px;margin:16px auto;display:block;box-shadow:0 18px 40px #0006}
+.hoje{display:inline-block;background:#e9c46a;color:#173d1e;font-weight:800;padding:6px 18px;border-radius:999px;letter-spacing:1px}
+.price{font-size:19px;margin-top:12px}.price b{font-size:44px;color:#e9c46a}
+.cta{display:block;background:linear-gradient(#f2c94c,#d9a521);color:#173d1e;font-weight:800;text-align:center;padding:17px;border-radius:999px;text-decoration:none;font-size:19px;margin:18px auto;max-width:540px;box-shadow:0 8px 22px #0004}
 .bullets{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.bullets span{background:#ffffff22;border:1px solid #ffffff44;padding:6px 12px;border-radius:999px;font-size:14px}
-h2{font-size:clamp(23px,5vw,32px);margin:38px 0 14px;color:#173d1e;text-align:center}
-.lista{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;background:#fff;border-radius:18px;padding:20px;box-shadow:0 4px 18px #0001}
+h2{font-size:clamp(23px,5vw,32px);margin:40px 0 14px;color:#173d1e;text-align:center;line-height:1.25}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;background:#fff;border-radius:18px;padding:22px;box-shadow:0 4px 18px #0001}
 .lista li{list-style:none}.lista li:before{content:"🌿 "}
 @media(max-width:560px){.lista{grid-template-columns:1fr}}
+.fullimg{width:100%;border-radius:18px;display:block;margin:18px 0;box-shadow:0 4px 18px #0002}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.trio div{background:#fff;border-radius:16px;padding:16px;text-align:center;box-shadow:0 4px 18px #0001}
+.trio img{width:100%;border-radius:12px;display:block;margin-bottom:10px}
+.trio b{color:#245c2c}
+@media(max-width:560px){.trio{grid-template-columns:1fr}}
 .amostra{background:#fff;border-radius:18px;overflow:hidden;margin:16px 0;box-shadow:0 4px 18px #0001}
-.amostra img{width:100%;height:230px;object-fit:cover;display:block}.amostra div{padding:18px}.amostra h3{color:#245c2c;margin-bottom:6px}
-.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.passos div{background:#fff;border-radius:16px;padding:18px;text-align:center}
+.amostra img{width:100%;max-height:340px;object-fit:cover;display:block}
+.amostra div{padding:18px}.amostra h3{color:#245c2c;margin-bottom:6px;font-size:21px}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.passos div{background:#fff;border-radius:16px;padding:18px;text-align:center;box-shadow:0 4px 18px #0001}
+.passos .n{font-size:30px}
 @media(max-width:560px){.passos{grid-template-columns:1fr}}
-.bonus{background:#173d1e;color:#fdf8ea;border-radius:20px;padding:24px;margin-top:16px}
-.bonus li{margin:10px 0 10px 18px}.bonus b{color:#e9c46a}
-.oferta{background:#fff;border:3px solid #245c2c;border-radius:22px;padding:26px;text-align:center;margin-top:20px}
-.oferta img{width:min(280px,75vw);border-radius:12px}
+.recebe{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.recebe div{background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 18px #0001}
+.recebe b{color:#245c2c}
+@media(max-width:560px){.recebe{grid-template-columns:1fr}}
+.bonuswrap{background:#173d1e;color:#fdf8ea;border-radius:20px;padding:26px 22px;margin-top:16px}
+.bonuswrap h2{color:#e9c46a;margin-top:0}
+.bonus{background:#ffffff14;border:1px solid #ffffff2a;border-radius:16px;padding:18px;margin:14px 0}
+.bonus h3{color:#e9c46a;margin-bottom:6px}
+.bonus img{width:100%;max-height:300px;object-fit:cover;border-radius:12px;display:block;margin:10px 0}
+.oferta{background:#fff;border:3px solid #245c2c;border-radius:22px;padding:28px 22px;text-align:center;margin-top:24px}
+.oferta img.mock{width:min(300px,78vw);border-radius:12px}
+.oferta .price b{color:#245c2c}
+.bandeiras{width:min(520px,92%);display:block;margin:14px auto 4px}
+.urgencia{color:#8a5a00;font-weight:700;margin-top:10px}
 .aviso{font-size:13px;color:#5a6655;text-align:center;margin-top:26px}
 </style></head><body>
-<header class="hero"><div class="wrap">
-<h1>O PODER DAS <span>ERVAS</span> NA SUA ROTINA</h1>
-<p class="sub"><b>+850 Receitas Naturais</b> de garrafadas, chás e bem-estar para preparar na cozinha da sua casa, com ingredientes simples e passo a passo.</p>
-<img src="https://elrocha01.github.io/garrafadas-naturais/assets/mockup-850.webp" alt="Livro 850 Receitas Naturais">
-<p class="price">Pagamento único<br><b>R$ 36,90</b></p>
-<a class="cta" href="https://lastlink.com/p/CF727CB3C/checkout-payment/">SIM! QUERO O MEU GUIA</a>
-<div class="bullets"><span>🌿 Fáceis de fazer</span><span>🌿 Ingredientes simples</span><span>🌿 Acesso imediato</span><span>🌿 Leia no celular</span></div>
-</div></header>
-<main class="wrap">
-<h2>Veja um pouco do que você vai encontrar</h2>
-<ul class="lista">
-<li>Chás para a rotina da noite</li><li>Garrafadas tradicionais de ervas</li>
-<li>Águas aromatizadas refrescantes</li><li>Sucos naturais do dia a dia</li>
-<li>Banhos de ervas relaxantes</li><li>Óleos aromatizados caseiros</li>
-<li>Infusões para depois das refeições</li><li>Chás gelados para o calor</li>
-<li>Receitas com gengibre e cúrcuma</li><li>Receitas com hortelã e capim-limão</li>
-<li>Receitas com camomila e erva-doce</li><li>Receitas com alecrim e manjericão</li>
-<li>Xaropes caseiros de frutas e mel</li><li>Pomadas e compressas de ervas</li>
-<li>Rotina natural da manhã</li><li>Rotina leve para o fim do dia</li>
-<li>Horta de ervas em vasos</li><li>Como secar e guardar suas ervas</li>
-<li>Combinações clássicas de chás</li><li>Receitas para compartilhar em família</li>
-</ul>
-<p style="text-align:center;margin-top:12px">E muito mais: são <b>850 receitas</b> organizadas por momento do dia e ingrediente.</p>
 
-<h2>Uma amostra do guia</h2>
-<div class="amostra"><img src="https://elrocha01.github.io/garrafadas-naturais/assets/extraction-DHWSVBcL.jpeg" alt="Preparo de ervas"><div><h3>Chá da noite para desacelerar</h3><p>Uma combinação simples de ervas para o ritual antes de dormir: água quente, infusão no tempo certo e o passo a passo para guardar as folhas sem perder o aroma.</p></div></div>
-<div class="amostra"><img src="https://elrocha01.github.io/garrafadas-naturais/assets/gotas-CLX1MxQG.webp" alt="Garrafada natural"><div><h3>Garrafada tradicional passo a passo</h3><p>Como montar sua garrafada em casa: escolha das ervas, proporção, tempo de descanso e como etiquetar cada garrafa para organizar sua prateleira.</p></div></div>
-<div class="amostra"><img src="https://elrocha01.github.io/garrafadas-naturais/assets/bonus6-BzusXyqF.jpeg" alt="Horta de ervas"><div><h3>Suas ervas sempre à mão</h3><p>Monte uma hortinha de vasos na janela e colha hortelã, alecrim e manjericão fresquinhos para suas receitas da semana.</p></div></div>
+<header class="hero"><div class="wrap">
+<p class="kicker">O PODER DAS ERVAS NA SUA ROTINA!</p>
+<h1>+850 Receitas Naturais<br><span>Garrafadas, Chás e Bem-Estar</span></h1>
+<p class="sub">Receitas tradicionais com ervas para preparar <b>na cozinha da sua casa</b>, com ingredientes simples e passo a passo fácil de seguir.</p>
+<img class="mock" src="assets/mockup-850.webp" alt="Livro 850 Receitas Naturais — Garrafadas, Chás e Bem-Estar">
+<span class="hoje">GARANTA HOJE!</span>
+<p class="price">Pagamento único<br><b>R$ 36,90</b></p>
+<a class="cta" href="https://lastlink.com/p/CF727CB3C/checkout-payment/">SIM! EU QUERO O GUIA COMPLETO!</a>
+<div class="bullets"><span>🌿 Rápidas e fáceis</span><span>🌿 Ingredientes simples</span><span>🌿 Acesso imediato</span><span>🌿 Leia no celular</span></div>
+</div></header>
+
+<main class="wrap">
+
+<h2>Veja a lista de receitas naturais que você vai receber, todas com base em ervas e ingredientes da natureza</h2>
+<ul class="lista">
+<li>Chás para desacelerar à noite</li>
+<li>Garrafadas tradicionais de ervas</li>
+<li>Águas aromatizadas refrescantes</li>
+<li>Sucos naturais do dia a dia</li>
+<li>Banhos de ervas relaxantes</li>
+<li>Óleos aromatizados caseiros</li>
+<li>Infusões para depois das refeições</li>
+<li>Chás gelados para o calor</li>
+<li>Receitas com gengibre</li>
+<li>Receitas com cúrcuma</li>
+<li>Receitas com hortelã</li>
+<li>Receitas com capim-limão</li>
+<li>Receitas com camomila</li>
+<li>Receitas com erva-doce</li>
+<li>Receitas com alecrim</li>
+<li>Receitas com manjericão</li>
+<li>Xaropes caseiros de frutas e mel</li>
+<li>Pomadas de ervas caseiras</li>
+<li>Compressas naturais</li>
+<li>Escalda-pés relaxante</li>
+<li>Rotina natural da manhã</li>
+<li>Rotina leve para o fim do dia</li>
+<li>Chá para começar o dia</li>
+<li>Chá para o ritual antes de dormir</li>
+<li>Garrafadas para a prateleira da cozinha</li>
+<li>Tinturas de ervas passo a passo</li>
+<li>Vinagres aromatizados</li>
+<li>Méis aromatizados com ervas</li>
+<li>Sais de banho caseiros</li>
+<li>Óleo para pernas cansadas</li>
+<li>Creme caseiro para os pés</li>
+<li>Máscaras naturais para o rosto</li>
+<li>Enxágue de ervas para os cabelos</li>
+<li>Óleo capilar caseiro</li>
+<li>Receitas para a pele no verão</li>
+<li>Receitas para os dias frios</li>
+<li>Horta de ervas em vasos</li>
+<li>Como secar suas ervas</li>
+<li>Como guardar ervas sem perder o aroma</li>
+<li>Combinações clássicas de chás</li>
+<li>Chás de flores comestíveis</li>
+<li>Receitas com hibisco</li>
+<li>Receitas com cavalinha</li>
+<li>Receitas com boldo</li>
+<li>Receitas com poejo</li>
+<li>Receitas com guaco</li>
+<li>Receitas com espinheira-santa</li>
+<li>Receitas com quebra-pedra</li>
+<li>Garrafadas com raízes</li>
+<li>Garrafadas com cascas</li>
+<li>Garrafadas com folhas frescas</li>
+<li>Garrafadas com sementes</li>
+<li>Bebidas naturais para a família</li>
+<li>Receitas para compartilhar</li>
+<li>Rituais de bem-estar em casa</li>
+<li>Aromas naturais para o ambiente</li>
+<li>Spray caseiro de ervas</li>
+<li>Sachês perfumados naturais</li>
+<li>Velas com ervas secas</li>
+<li>Sabonetes artesanais de ervas</li>
+<li>Planejamento da semana natural</li>
+<li>Lista de compras de ervas</li>
+<li>Calendário de colheita da horta</li>
+<li>Diário da sua rotina natural</li>
+</ul>
+<p style="text-align:center;margin-top:14px">Lembrando: essas são <b>apenas algumas</b> das receitas… São <b>+ de 850 opções</b> organizadas por momento do dia e ingrediente.</p>
+
+<img class="fullimg" src="assets/extraction-DHWSVBcL.jpeg" alt="Preparo tradicional de ervas">
+
+<div class="trio">
+<div><img src="assets/capsule-BO1qp7KH.webp" alt="Chás de ervas"><b>Chás e infusões de ervas</b><p>Combinações clássicas para cada momento do dia.</p></div>
+<div><img src="assets/capsule-BO1qp7KH.webp" alt="Garrafadas tradicionais"><b>Garrafadas tradicionais</b><p>O passo a passo das garrafas de ervas da prateleira.</p></div>
+<div><img src="assets/capsule-BO1qp7KH.webp" alt="Pomadas e óleos caseiros"><b>Pomadas e óleos caseiros</b><p>Preparo artesanal para o cuidado diário.</p></div>
+</div>
+
+<h2>Confira abaixo apenas uma AMOSTRA do que você encontrará:</h2>
+
+<div class="amostra"><img src="assets/pressao-CldoE5Vb.webp" alt="Chá da noite"><div>
+<h3>Um copo de chá à noite para desacelerar…</h3>
+<p>Descubra como uma mistura de ervas e grãos especiais transforma um simples copo antes de dormir em um ritual de relaxamento: o passo a passo da infusão, o tempo certo de descanso e como guardar as folhas sem perder o aroma, para fechar o dia com calma e cuidar da sua rotina.</p>
+</div></div>
+
+<div class="amostra"><img src="assets/desejos-CYNGyvPG.jpeg" alt="Xarope caseiro de frutas e ervas"><div>
+<h3>Xarope caseiro de frutas e ervas para o ritual a dois…</h3>
+<p>Aprenda a preparar em casa um xarope artesanal de frutas, mel e ervas aromáticas, perfeito para acompanhar um momento especial a dois. Uma combinação saborosa, feita com ingredientes simples, para deixar a noite mais leve e gostosa.</p>
+</div></div>
+
+<div class="amostra"><img src="assets/gotas-CLX1MxQG.webp" alt="Tintura de ervas em gotas"><div>
+<h3>Gotas de ervas na sua rotina das refeições…</h3>
+<p>Você vai aprender a fazer sua própria tintura de ervas em casa: escolha das plantas, proporção, tempo de maceração e como pingar algumas gotas na água antes das refeições, do jeito tradicional, com tudo explicado passo a passo.</p>
+</div></div>
+
+<div class="amostra"><img src="assets/varizes-AFMgCcZS.jpeg" alt="Óleo de ervas para as pernas"><div>
+<h3>Óleo especial de ervas para pernas cansadas…</h3>
+<p>Você vai precisar de poucas ervas e um bom óleo vegetal: a mistura descansa por alguns dias para liberar todo o aroma e depois entra na sua rotina de massagem nas pernas, no fim do dia, para aquela sensação de leveza e conforto depois de ficar muito tempo em pé.</p>
+</div></div>
+
+<div class="amostra"><img src="assets/articulacoes-CUdJnlVq.jpg" alt="Pomada de ervas caseira"><div>
+<h3>Pomada de ervas para o conforto dos pés e das pernas…</h3>
+<p>Descubra o preparo artesanal de uma pomada de ervas para passar nos pés e nas pernas antes de dormir e ao acordar: textura, ponto certo, como envasar e guardar, para uma rotina de cuidado e bem-estar a cada passo.</p>
+</div></div>
 
 <h2>Como funciona?</h2>
 <div class="passos">
-<div><b>1. Pagamento seguro</b><p>Pix ou cartão, em poucos minutos.</p></div>
-<div><b>2. Receba por e-mail</b><p>O acesso ao livro digital chega no seu e-mail.</p></div>
-<div><b>3. Acesse onde quiser</b><p>Celular, computador ou impresso, você escolhe.</p></div>
+<div><p class="n">🔒</p><b>Pagamento 100% seguro</b><p>Pix ou cartão de crédito para liberar suas +850 receitas naturais.</p></div>
+<div><p class="n">📧</p><b>Receba por e-mail</b><p>O acesso ao seu livro digital chega direto no seu e-mail.</p></div>
+<div><p class="n">📱</p><b>Acesse onde quiser</b><p>Celular, computador, em qualquer lugar. É só abrir e praticar suas receitas — e, se preferir, o arquivo é organizado para imprimir.</p></div>
 </div>
 
 <h2>O que você recebe</h2>
-<div class="bonus"><p><b>Comprando hoje, você leva também +6 bônus:</b></p><ul>
-<li><b>Bônus 1:</b> Rotina natural da mulher madura</li>
-<li><b>Bônus 2:</b> Óleos essenciais no dia a dia</li>
-<li><b>Bônus 3:</b> 10 banhos de ervas relaxantes</li>
-<li><b>Bônus 4:</b> 50 sucos e águas aromatizadas</li>
-<li><b>Bônus 5:</b> Desafio 7 dias de rotina leve</li>
-<li><b>Bônus 6:</b> Horta de ervas em casa</li>
-</ul></div>
+<p style="text-align:center;margin-bottom:14px">Um guia completo de receitas tradicionais para trazer as plantas para dentro da sua rotina, sem complicação:</p>
+<div class="recebe">
+<div><b>📖 O guia completo</b><p>+850 receitas de garrafadas, chás e bem-estar, organizadas por momento do dia e ingrediente, com passo a passo.</p></div>
+<div><b>🌿 Ingredientes do dia a dia</b><p>Ervas e itens simples, fáceis de encontrar e de cultivar em vasos em casa.</p></div>
+<div><b>⚡ Acesso imediato</b><p>Pagou, recebeu no e-mail. Leia no celular, no computador ou imprima as suas favoritas.</p></div>
+</div>
+
+<div class="bonuswrap">
+<h2>COMPRANDO HOJE VOCÊ LEVARÁ +6 BÔNUS EXCLUSIVOS</h2>
+<p style="text-align:center">Veja todos os bônus exclusivos que você vai receber:</p>
+
+<div class="bonus"><h3>BÔNUS 1: Rotina Natural da Mulher Madura</h3>
+<p>Um guia de receitas e rituais naturais para a mulher madura cuidar da rotina com leveza: chás, banhos e cuidados diários pensados para essa fase da vida.</p></div>
+
+<div class="bonus"><h3>BÔNUS 2: O Poder dos Óleos Essenciais</h3>
+<p>Aprenda tudo sobre os óleos essenciais: como usar no ambiente, nos banhos e nas massagens do dia a dia, para você e sua família.</p></div>
+
+<div class="bonus"><h3>BÔNUS 3: 10 Banhos Poderosos de Ervas</h3>
+<img src="assets/bonus3-GqmVSC5A.webp" alt="Banhos de ervas">
+<p>10 banhos naturais para equilibrar a energia, relaxar depois de um dia puxado e promover uma sensação geral de harmonia.</p></div>
+
+<div class="bonus"><h3>BÔNUS 4: 50 Receitas de Sucos e Águas Aromatizadas</h3>
+<img src="assets/bonus4-dsY7Df5E.webp" alt="Sucos naturais">
+<p>50 combinações refrescantes de sucos e águas aromatizadas para hidratar o dia com sabor e ingredientes naturais.</p></div>
+
+<div class="bonus"><h3>BÔNUS 5: Desafio 7 Dias de Rotina Leve</h3>
+<img src="assets/bonus5-13St6JU9.webp" alt="Desafio 7 dias">
+<p>Um plano simples de 7 dias para organizar sua rotina natural: um ritual por dia, sem complicação, para criar o hábito.</p></div>
+
+<div class="bonus"><h3>BÔNUS 6: Horta de Ervas em Casa</h3>
+<img src="assets/bonus6-BzusXyqF.jpeg" alt="Horta de ervas em casa">
+<p>Aprenda a cultivar as plantas das suas receitas em vasos, na janela ou no quintal, e colha sempre fresquinho.</p></div>
+</div>
 
 <div class="oferta">
-<h2 style="margin-top:0">850 Receitas Naturais + 6 bônus</h2>
-<img src="https://elrocha01.github.io/garrafadas-naturais/assets/mockup-850.webp" alt="850 Receitas Naturais">
-<p class="price"><b>R$ 36,90</b><br>pagamento único • acesso imediato</p>
-<a class="cta" href="https://lastlink.com/p/CF727CB3C/checkout-payment/">SIM! QUERO O MEU GUIA</a>
-<p>Pix ou cartão de crédito</p>
+<h2 style="margin-top:0">PACOTE COMPLETO<br>+850 RECEITAS NATURAIS + 6 BÔNUS</h2>
+<img class="mock" src="assets/mockup-850.webp" alt="850 Receitas Naturais + 6 bônus">
+<span class="hoje">GARANTA HOJE!</span>
+<p class="price">Por apenas<br><b>R$ 36,90</b><br>pagamento único • acesso imediato</p>
+<a class="cta" href="https://lastlink.com/p/CF727CB3C/checkout-payment/">SIM! EU QUERO O GUIA COMPLETO!</a>
+<p class="urgencia">⚠️ ATENÇÃO: garanta hoje o pacote completo com os 6 bônus inclusos!</p>
+<img class="bandeiras" src="assets/bandeiras-aqYpSHG_.png" alt="Pix, Visa, Mastercard, American Express, Elo e Hipercard">
+<p>Pix ou cartão de crédito • compra 100% segura</p>
 </div>
+
 <p class="aviso">Conteúdo de bem-estar e receitas tradicionais caseiras. Não substitui acompanhamento médico, diagnóstico ou tratamento. Se você usa medicamentos, está grávida ou tem alguma condição de saúde, converse com seu médico antes de consumir qualquer preparo.</p>
 </main></body></html>
